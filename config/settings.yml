@@ -1,0 +1,22 @@
+plugins:
+  xenforo_mirror_enabled:
+    default: false
+    client: false
+  xenforo_mirror_base_url:
+    default: ""
+    client: false
+  xenforo_mirror_forum_urls:
+    type: list
+    list_type: simple
+    default: ""
+    client: false
+  xenforo_mirror_max_threads_per_forum:
+    default: 30
+    min: 1
+    max: 200
+    client: false
+  xenforo_mirror_request_delay_ms:
+    default: 500
+    min: 0
+    max: 10000
+    client: false

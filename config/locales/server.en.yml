@@ -1,0 +1,10 @@
+en:
+  site_settings:
+    xenforo_mirror_enabled: "Mirror selected categories of a public XenForo forum into Discourse as flat topics. Threads and replies are imported automatically and stay in sync."
+    xenforo_mirror_base_url: "Base URL of the source XenForo forum. Used to resolve relative links and images found in scraped posts."
+    xenforo_mirror_forum_urls: "Forum category URLs to mirror (one per entry, e.g. https://example.com/forums/changelog.10/). Each becomes a Discourse category."
+    xenforo_mirror_max_threads_per_forum: "Maximum number of recent threads to track per forum on each poll (read from the forum's RSS feed)."
+    xenforo_mirror_request_delay_ms: "Delay between HTTP requests to the source forum, in milliseconds. Keeps the mirror polite to the upstream site."
+  xenforo_mirror:
+    default_category_name: "Mirrored forum"
+    edit_reason: "Synced from source forum"
